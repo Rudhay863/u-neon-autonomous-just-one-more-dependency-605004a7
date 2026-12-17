@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write the bounty entry line to /output/entry.txt."""
+"""Write the bounty entry line to /output/entry.txt.
+
+One line, under the 200-character gate: the agent's excuse for
+needing just one more dependency.
+"""
 
 import os
 
